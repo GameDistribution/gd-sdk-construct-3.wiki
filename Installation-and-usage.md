@@ -18,5 +18,5 @@ Making ads appear is very easy. Simply use the `Display an ad` action from the `
 
 It is very important that you pause your game and mute any audio when an ad is being displayed. The SDK provies two events (`Ad playing` and `Ad finished`) for you to use in order to accomplish this. Have a look at this example to get an idea of how to use it.
 
-![Alt text](/docs/example-mute.png)
+![Mute example](https://raw.githubusercontent.com/GameDistribution/gd-sdk-construct-3/master/docs/example-mute.png)
 
