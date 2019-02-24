@@ -1,5 +1,7 @@
 # GameDistribution SDK for Construct 3
 
+![](https://imgur.com/hiaWlG1.jpg)
+
 ## Installation
 
 - Make sure you have an account and registered your game at https://developer.gamedistribution.com/
