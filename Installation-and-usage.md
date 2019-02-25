@@ -12,24 +12,22 @@
 * Restart the editor
 * Double click your stage and select `GameDistribution SDK`
 
-![](https://imgur.com/c3akPXR.jpg)
+![](https://i.imgur.com/fx7IFxu.png)
 
 * Select the new `GameDistribution SDK` object in the project folder
 
-![](https://imgur.com/wV9ULhn.png)
+![](https://imgur.com/tipgK1y.png)
 
 * Copy your Game ID and paste it into the `Game ID` field in the object properties.
 
-![](https://i.imgur.com/rOIU3zn.png)
+You can find your Game ID within your Gamedistribution control panel after creating a new game.
 
-You can find yout Game ID within your Gamedistribution control panel after creating a new game.
-
-![](https://i.imgur.com/WMXeUzf.png?2)
+![](https://i.imgur.com/Q3npGRz.png)
 
 ## Making ads appear
 Making ads appear is very easy. Simply use the `Display an ad` action from the `GameDistribution SDK` object within your event sheet.
 
-![](https://i.imgur.com/zBLe71A.png)
+![](https://i.imgur.com/Zq7GWc1.png)
 
 It is very important that you pause your game and mute any audio when an ad is being displayed. The SDK provies two events (`Ad playing` and `Ad finished`) for you to use in order to accomplish this. Have a look at this example to get an idea of how to use it.
 
