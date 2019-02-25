@@ -9,12 +9,12 @@
 * In your project, go to `Menu > View > Addon manager`
 * Click `Install new addon`
 * Select and upload the `.c3addon` file you've just downloaded
-* Restart the editor
+* Restart the editor (refresh your browser if you are using the online version)
 * Double click your stage and select `GameDistribution SDK`
 
 ![](https://i.imgur.com/rB2XIgA.png)
 
-* Select the new `GameDistribution SDK` object in the project folder
+* Select the new `GameDistribution SDK` object in the project folder.
 
 ![](https://i.imgur.com/HRBrndH.png)
 
