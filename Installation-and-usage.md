@@ -1,6 +1,5 @@
+![](https://i.imgur.com/2CexZ6P.png)
 # GameDistribution SDK for Construct 3
-
-![](https://imgur.com/GD5g1JA.jpg)
 
 ## Installation
 
