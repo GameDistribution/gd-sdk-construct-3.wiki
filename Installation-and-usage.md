@@ -3,10 +3,12 @@
 
 ## Installation
 
-* Make sure you have an account and registered your game at <a href="https://developer.gamedistribution.com/" target="_blank">developer.gamedistribution.com</a> 
+* Make sure you have an account and your game is registered on <a href="https://developer.gamedistribution.com/" target="_blank">developer.gamedistribution.com</a> 
 * Download the latest version of the plugin from here: 
-<a href="https://github.com/GameDistribution/gd-sdk-contstruct-3/raw/master/dist/gamedistribution-sdk.c3addon" target="_blank">github.com/GameDistribution/gd-sdk-contstruct-3/raw/master/dist/gamedistribution-sdk.c3addon</a> 
-* In your project, go to `Menu > View > Addon manager`
+<a href="https://github.com/GameDistribution/gd-sdk-contstruct-3/raw/master/dist/gamedistribution-sdk.c3addon" target="_blank">sdk.c3addon</a> 
+
+
+* In your Construct3 project, go to `Menu > View > Addon manager`
 * Click `Install new addon`
 * Select and upload the `.c3addon` file you've just downloaded
 * Restart the editor (refresh your browser if you are using the online version)
@@ -31,7 +33,11 @@ Making ads appear is very easy. Simply use the `Display an ad` action from the `
 
 ![](https://i.imgur.com/x5YJSxz.png)
 
-It is very important that you pause your game and mute any audio when an ad is being displayed. The SDK provies two events (`Ad playing` and `Ad finished`) for you to use in order to accomplish this. Have a look at this example to get an idea of how to use it.
+It is very important that you pause your game and mute any audio when an ad is being displayed. 
+
+The SDK provides two events (`Ad playing` and `Ad finished`) for you to use in order to accomplish this. 
+
+Have a look at this example to get an idea of how to use it.
 
 ![Mute example](https://raw.githubusercontent.com/GameDistribution/gd-sdk-construct-3/master/docs/example-mute.png)
 
