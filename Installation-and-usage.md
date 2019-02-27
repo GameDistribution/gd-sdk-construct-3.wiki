@@ -3,9 +3,9 @@
 
 ## Installation
 
-* Make sure you have an account and registered your game at https://developer.gamedistribution.com/
+* Make sure you have an account and registered your game at <a href="https://developer.gamedistribution.com/" target="_blank">developer.gamedistribution.com</a> 
 * Download the latest version of the plugin from here: 
-https://github.com/GameDistribution/gd-sdk-contstruct-3/raw/master/dist/gamedistribution-sdk.c3addon
+<a href="https://github.com/GameDistribution/gd-sdk-contstruct-3/raw/master/dist/gamedistribution-sdk.c3addon" target="_blank">github.com/GameDistribution/gd-sdk-contstruct-3/raw/master/dist/gamedistribution-sdk.c3addon</a> 
 * In your project, go to `Menu > View > Addon manager`
 * Click `Install new addon`
 * Select and upload the `.c3addon` file you've just downloaded
