@@ -1,4 +1,4 @@
-![](https://i.imgur.com/2CexZ6P.png)
+![](https://static.gamedistribution.com/wiki/2CexZ6P.png)
 # GameDistribution SDK for Construct 3
 
 ## Installation
@@ -14,24 +14,24 @@
 * Restart the editor (refresh your browser if you are using the online version)
 * Double click your stage and select `GameDistribution SDK`
 
-![](https://i.imgur.com/rB2XIgA.png)
+![](https://static.gamedistribution.com/wiki/rB2XIgA.png)
 
 * Select the new `GameDistribution SDK` object in the project folder.
 
-![](https://i.imgur.com/HRBrndH.png)
+![](https://static.gamedistribution.com/wiki/HRBrndH.png)
 
 * Copy your Game ID and paste it into the `Game ID` field in the object properties.
 
-![](https://i.imgur.com/rUFsI9J.png)
+![](https://static.gamedistribution.com/wiki/rUFsI9J.png)
 
 You can find your Game ID within your Gamedistribution control panel after creating a new game.
 
-![](https://i.imgur.com/wYAMvqF.png)
+![](https://static.gamedistribution.com/wiki/wYAMvqF.png)
 
 ## Making ads appear
 Making ads appear is very easy. Simply use the `Display an ad` action from the `GameDistribution SDK` object within your event sheet.
 
-![](https://i.imgur.com/x5YJSxz.png)
+![](https://static.gamedistribution.com/wiki/x5YJSxz.png)
 
 It is very important that you pause your game and mute any audio when an ad is being displayed. 
 
@@ -40,4 +40,3 @@ The SDK provides two events (`Ad playing` and `Ad finished`) for you to use in o
 Have a look at this example to get an idea of how to use it.
 
 ![Mute example](https://raw.githubusercontent.com/GameDistribution/gd-sdk-construct-3/master/docs/example-mute.png)
-
