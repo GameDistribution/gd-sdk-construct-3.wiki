@@ -1,5 +1,5 @@
 ![](https://static.gamedistribution.com/wiki/2CexZ6P.png)
-# GameDistribution SDK for Construct 3
+# GameDistribution SDK for Construct 3 1.1.0
 
 ## Installation
 
