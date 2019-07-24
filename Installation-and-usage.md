@@ -29,14 +29,30 @@ You can find your Game ID within your Gamedistribution control panel after creat
 ![](https://static.gamedistribution.com/wiki/wYAMvqF.png)
 
 ## Making ads appear
-Making ads appear is very easy. Simply use the `Display an ad` action from the `GameDistribution SDK` object within your event sheet.
+Making ads appear is very easy. Simply use the `Show an advertisement` action from the `GameDistribution SDK` object within your event sheet. Choose "Interstitial" ad type to show a standard ad.
 
-![](https://static.gamedistribution.com/wiki/x5YJSxz.png)
+![](https://static.gamedistribution.com/wiki/sadv24072019.png)
 
 It is very important that you pause your game and mute any audio when an ad is being displayed. 
 
-The SDK provides two events (`Ad playing` and `Ad finished`) for you to use in order to accomplish this. 
+The SDK provides two events (`Advertisement is active` and `Advertisement is not active`) for you to use in order to accomplish this. 
 
 Have a look at this example to get an idea of how to use it.
 
 ![Mute example](https://raw.githubusercontent.com/GameDistribution/gd-sdk-construct-3/master/docs/example-mute.png)
+
+
+## Rewarded ads :boom: :new:
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://blog.gamedistribution.com/rewarded-ads-are-here/)
+
+Recommended way of using rewarded ads is preloading the ad first and show it when your user wants to get a reward. Our SDK provides an event (`Preloaded advertisement`) for this purpose.
+
+To preload a rewarded ad is also very easy! Just use our `preloadAd` action and set ad type parameter as `Rewarded`.
+
+![](https://static.gamedistribution.com/wiki/pr24072019.png)
+
+To show the rewarded ad, simply use the `Show an advertisement` action and set ad type parameter as `Rewarded`.
+
+![](https://static.gamedistribution.com/wiki/sr24072019.png)
+
+
