@@ -61,7 +61,7 @@ To show the rewarded ad, simply use the `Show a rewarded advertisement`.
 
 You can use multiple ad slots for rewarded ads and give your players multiple way of gathering rewards. Samples below is very nice way of implementing this feature.
 
-`Letm them watch an ad to increase their attacks!` <br>
+`Let them watch an ad to increase their attacks!` <br>
 <img src="https://static.gamedistribution.com/wiki/rewarded-usage-1.png" width="70%">
 <br>
 
