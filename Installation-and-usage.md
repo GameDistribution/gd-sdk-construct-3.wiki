@@ -56,7 +56,7 @@ Don’t worry about spamming users with ads by placing ad-calls on too many butt
 
 
 ## Rewarded ads :boom: :new:
-Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://blog.gamedistribution.com/rewarded-ads-are-here/)
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://static.gamedistribution.com/rewarded-ads-are-here/)
 
 Recommended way of using rewarded ads is preloading the ad first and show it when your user wants to get a reward. Our SDK provides an event (`Is rewarded advertisement available`) for this purpose.
 
