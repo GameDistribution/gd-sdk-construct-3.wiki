@@ -54,6 +54,8 @@ To get the most out of your game revenue and to maintain a user friendly experie
 
 Don’t worry about spamming users with ads by placing ad-calls on too many buttons: we regulate the ad-interval through the SDK, so users will only see an ad when the set time-frame has passed.  
 
+DO NOT FORGET TO SET "Worker Mode":"No". BECAUSE Construct3 does not support worker Mode in web view.
+
 
 ## Rewarded ads :boom: :new:
 Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://static.gamedistribution.com/rewarded-ads-are-here/)
