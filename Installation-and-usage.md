@@ -58,7 +58,7 @@ DO NOT FORGET TO SET "Worker Mode":"No". BECAUSE Construct3 does not support wor
 
 
 ## Rewarded ads :boom: :new:
-Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://static.gamedistribution.com/rewarded-ads-are-here/)
+Users can watch an in-game video and receive rewards (like in-game currency, premium content, extra lives and credits, etc) in return. For detailed explanations: [Rewarded Ads are here!](https://static.gamedistribution.com/rewarded-ads-are-here/index.html)
 
 Recommended way of using rewarded ads is preloading the ad first and show it when your user wants to get a reward. Our SDK provides an event (`Is rewarded advertisement available`) for this purpose.
 
