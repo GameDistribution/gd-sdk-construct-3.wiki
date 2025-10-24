@@ -5,7 +5,7 @@
 
 * Make sure you have an account and your game is registered on <a href="https://developer.gamedistribution.com/" target="_blank">developer.gamedistribution.com</a> 
 * Download the latest version of the plugin from here: 
-<a href="https://github.com/GameDistribution/gd-sdk-contstruct-3/raw/master/dist/gamedistribution-sdk.c3addon" target="_blank">sdk.c3addon</a> 
+<a href="https://github.com/GameDistribution/gd-sdk-contstruct-3-v2/raw/main/dist/gamedistribution-sdk.c3addon" target="_blank">sdk.c3addon</a> 
 
 
 * In your Construct3 project, go to `Menu > View > Addon manager`
@@ -13,6 +13,11 @@
 * Select and upload the `.c3addon` file you've just downloaded
 * Restart the editor (refresh your browser if you are using the online version)
 * Double click your stage and select `GameDistribution SDK`
+
+
+> [!WARNING]  
+> Click <a href="https://github.com/GameDistribution/gd-sdk-construct-3/raw/master/dist/gamedistribution-sdk.c3addon" target="_blank">here</a>  to access the Construct 3 legacy addon.
+
 
 <img src="https://static.gamedistribution.com/wiki/rB2XIgA.png" width="70%">
 
